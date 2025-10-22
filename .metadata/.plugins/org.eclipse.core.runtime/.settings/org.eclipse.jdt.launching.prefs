@@ -1,0 +1,2 @@
+eclipse.preferences.version=1
+org.eclipse.jdt.launching.PREF_VM_XML=<?xml version\="1.0" encoding\="UTF-8" standalone\="no"?>\n<vmSettings defaultVM\="57,org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType13,1761009756521">\n    <vmType id\="org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType">\n        <vm id\="1761009756521" name\="openjdk" path\="/nix/store/0x556ql275jkl46k6lklpyvwn5c4p244-openjdk-21.0.8+9/lib/openjdk"/>\n    </vmType>\n</vmSettings>\n
